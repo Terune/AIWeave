@@ -1,0 +1,17 @@
+[project]
+name = "aiweave-api"
+version = "0.1.0"
+description = "Minimal FastAPI-oriented API scaffold"
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.13.0",
+    "fastapi>=0.110.0",
+    "httpx>=0.24.0,<0.28.0",
+    "psycopg2-binary>=2.9.0",
+    "PyPDF2>=3.0.0",
+    "PyJWT>=2.8.0",
+    "sqlalchemy>=2.0.0",
+]
+
+[tool.unittest]
+start-directory = "tests"

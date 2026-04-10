@@ -1,0 +1,65 @@
+# AIWeave - Root .gitignore
+
+# Sisyphus planning files
+.sisyphus/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+.cache/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker volumes (if not using named volumes)
+postgres-data/
+pgdata/
+
+# Build outputs (if any at root)
+dist/
+build/
+out/
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Misc
+*.pid
+*.seed
+*.pid.lock

@@ -1,0 +1,61 @@
+AIWeave Project
+Copyright 2026 AIWeave Contributors
+
+This product contains software developed by the AIWeave Project.
+
+Third-Party Dependencies
+========================
+
+This software incorporates the following third-party components:
+
+Backend Dependencies
+--------------------
+- FastAPI (MIT License)
+- SQLAlchemy (MIT License)
+- Alembic (MIT License)
+- PostgreSQL (PostgreSQL License)
+- pgvector (PostgreSQL License)
+- PyPDF2 (BSD 3-Clause License)
+- PyJWT (MIT License)
+- httpx (BSD 3-Clause License)
+- python-dotenv (BSD 3-Clause License)
+
+Frontend Dependencies
+---------------------
+- Next.js (MIT License)
+- React (MIT License)
+- Auth.js (ISC License)
+- Tailwind CSS (MIT License)
+- React Markdown (MIT License)
+- remark-gfm (MIT License)
+
+Development Tools
+-----------------
+- TypeScript (Apache 2.0 License)
+- Vitest (MIT License)
+- Playwright (Apache 2.0 License)
+- ESLint (MIT License)
+
+Originality Statement
+=====================
+
+All code in this repository, unless otherwise noted in the file headers,
+is original work created by the AIWeave contributors. No external code
+has been copied without proper attribution and license compliance.
+
+For the complete licenses of third-party dependencies, please refer to
+the respective projects' repositories or the node_modules/package
+distributions.
+
+Trademarks
+==========
+
+"AIWeave" and the AIWeave logo are trademarks of the AIWeave Project.
+This license does not grant permission to use these trademarks except
+as required to describe the origin of the software.
+
+Contact
+=======
+
+For licensing inquiries, please contact:
+https://github.com/yourusername/aiweave

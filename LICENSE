@@ -1,0 +1,98 @@
+Business Source License 1.1
+
+Terms
+
+The Licensor hereby grants you the right to copy, modify, create derivative
+works, redistribute, and make non-production use of the Licensed Work. The
+Licensor may make an Additional Use Grant, above, permitting limited
+production use.
+
+Effective on the Change Date, or the fourth anniversary of the first publicly
+available distribution of a specific version of the Licensed Work under this
+License, whichever comes first, the Licensor hereby grants you rights under
+the terms of the Apache License, Version 2.0, accessible at
+https://www.apache.org/licenses/LICENSE-2.0.
+
+Additional Use Grant
+
+You may use the Licensed Work for your internal business purposes, academic
+research, and personal use, subject to the following restrictions:
+
+1. INTERNAL USE PERMITTED
+   You may install, run, and modify the Licensed Work for internal business
+   operations within your organization, including for enterprise teams and
+   departments. This includes using AIWeave to create, manage, and collaborate
+   on documents and research projects within your company.
+
+2. ACADEMIC AND RESEARCH USE PERMITTED
+   Educational institutions, researchers, and students may use the Licensed
+   Work for teaching, learning, and research purposes without restriction.
+
+3. NON-COMMERCIAL DISTRIBUTION PERMITTED
+   You may distribute unmodified or modified copies of the Licensed Work,
+   provided that such distribution is not primarily intended for or directed
+   toward commercial advantage or monetary compensation.
+
+4. HOSTED SERVICE RESTRICTION
+   You may NOT offer the Licensed Work as a hosted or managed service,
+   including but not limited to software-as-a-service (SaaS), platform-as-a-
+   service (PaaS), or any cloud-based service that provides functionality
+   substantially similar to AIWeave, where the Licensed Work is made available
+to third parties for a fee or as part of a commercial offering.
+
+5. COMMERCIAL SALE RESTRICTION
+   You may NOT sell, resell, license, sublicense, or otherwise commercially
+   exploit the Licensed Work itself as a standalone product or service.
+
+6. TRADEMARK RESTRICTION
+   This license does not grant permission to use the trade names, trademarks,
+   service marks, or product names of the Licensor, except as required for
+   reasonable and customary use in describing the origin of the work and
+   reproducing the content of the NOTICE file.
+
+Exceptions
+
+If you have received the Licensed Work from the Licensor under a separate
+commercial license agreement, the terms of that agreement supersede the
+restrictions above for your specific use case.
+
+Patent Grant
+
+Each contributor grants you a non-exclusive, worldwide, royalty-free patent
+license under the contributor's essential patent claims, to make, have made,
+use, sell, offer for sale, import, and otherwise run, modify and propagate
+the contents of this license.
+
+Limitations
+
+THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE LICENSED WORK OR THE USE OR OTHER
+DEALINGS IN THE LICENSED WORK.
+
+Definitions
+
+"Licensed Work" means the software and documentation made available under
+this License, including all source code, object code, and related materials.
+
+"Licensor" means the AIWeave Project and its contributors.
+
+"Change Date" means the date four (4) years from the date of the first
+publicly available distribution of a specific version of the Licensed Work
+under this License.
+
+"Change License" means Apache License, Version 2.0.
+
+---
+
+Business Source License 1.1
+Copyright (c) 2026 AIWeave Project
+
+This software is licensed under the Business Source License 1.1.
+You may use this software according to the terms specified above.
+
+As of the Change Date, this software will be automatically relicensed
+under the Apache License, Version 2.0.

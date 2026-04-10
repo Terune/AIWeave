@@ -1,0 +1,192 @@
+@import "tw-animate-css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --radius: 0.5rem;
+    
+    /* Status Colors */
+    --color-draft-pending: #f59e0b;
+    --color-draft-approved: #10b981;
+    --color-draft-rejected: #ef4444;
+    --color-draft-stale: #6b7280;
+    --color-draft-merged: #8b5cf6;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  /* Button Variants */
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-blue-600 text-white shadow-sm hover:bg-blue-700 focus:ring-blue-500;
+  }
+
+  .btn-secondary {
+    @apply btn border border-gray-300 bg-white text-gray-700 hover:bg-gray-50 focus:ring-gray-500;
+  }
+
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+
+  .btn-ghost {
+    @apply btn text-gray-600 hover:bg-gray-100 hover:text-gray-900;
+  }
+
+  /* Card */
+  .card {
+    @apply rounded-xl border border-gray-200 bg-white shadow-sm;
+  }
+
+  .card-hover {
+    @apply card transition-all hover:border-gray-300 hover:shadow-md;
+  }
+
+  /* Form Inputs */
+  .input {
+    @apply block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm placeholder-gray-400 transition-colors focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500;
+  }
+
+  .input-error {
+    @apply input border-red-300 focus:border-red-500 focus:ring-red-500;
+  }
+
+  /* Status Badges */
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .badge-pending {
+    @apply badge bg-amber-100 text-amber-800;
+  }
+
+  .badge-approved {
+    @apply badge bg-green-100 text-green-800;
+  }
+
+  .badge-rejected {
+    @apply badge bg-red-100 text-red-800;
+  }
+
+  .badge-merged {
+    @apply badge bg-purple-100 text-purple-800;
+  }
+
+  /* Page Layout */
+  .page-container {
+    @apply mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8;
+  }
+
+  .page-header {
+    @apply mb-8 flex items-center justify-between;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold text-gray-900;
+  }
+
+  /* Markdown Preview */
+  .markdown-preview h1 {
+    @apply mb-4 text-2xl font-bold text-gray-900;
+  }
+
+  .markdown-preview h2 {
+    @apply mb-3 mt-6 text-xl font-semibold text-gray-800;
+  }
+
+  .markdown-preview h3 {
+    @apply mb-2 mt-4 text-lg font-semibold text-gray-700;
+  }
+
+  .markdown-preview p {
+    @apply mb-3 leading-relaxed text-gray-700;
+  }
+
+  .markdown-preview ul {
+    @apply mb-3 list-disc space-y-1 pl-6;
+  }
+
+  .markdown-preview ol {
+    @apply mb-3 list-decimal space-y-1 pl-6;
+  }
+
+  .markdown-preview code {
+    @apply rounded bg-gray-100 px-1.5 py-0.5 font-mono text-sm text-gray-800;
+  }
+
+  .markdown-preview pre {
+    @apply mb-3 overflow-x-auto rounded-lg bg-gray-900 p-4;
+  }
+
+  .markdown-preview pre code {
+    @apply bg-transparent p-0 text-gray-100;
+  }
+
+  .markdown-preview blockquote {
+    @apply mb-3 border-l-4 border-blue-300 pl-4 italic text-gray-600;
+  }
+
+  .markdown-preview a {
+    @apply text-blue-600 underline hover:text-blue-800;
+  }
+
+  .markdown-preview strong {
+    @apply font-semibold text-gray-900;
+  }
+}
